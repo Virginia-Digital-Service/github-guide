@@ -155,8 +155,6 @@ Information required:
   - Committer team
   - Any other teams/child teams
 - Verification that you are requesting a public repository
-  - Include an assessment of benefits and risks of being public
-  - Private repositories should be created within the [GitHub Enterprise](https://github.com/enterprises/Commonwealth-of-Virginia)
 
 ### Repository-Level Access Requests
 
@@ -213,7 +211,7 @@ Review the [list of sent invitations](https://github.com/orgs/Virginia-Digital-S
 
 ### Review activity log
 
-The audit log for organization activity must be reviewed on a monthly basis. TKTK <!-- Export the log as a CSV and attach it to the _name_of_ticket_here_ in internal CMS GitHub. Any org members can do this. https://github.com/organizations/DSACMS/settings/audit-log -->
+The audit log for organization activity must be reviewed on a monthly basis. Export the log as a CSV and attach it to the monthly compliance report issue in the [compliance-report internal repo](https://github.com/COV-VDS/public-github-compliance-reports). Any org members can do this. https://github.com/organizations/Virginia-Digital-Service/settings/audit-log
 
 - Organization Membership
 - Team Management
@@ -237,7 +235,7 @@ Two-factor authentication is required for everyone under the VDS organization.
 [https://github.com/organizations/Virginia-Digital-Service/settings/security_products](https://github.com/organizations/Virginia-Digital-Service/settings/security_products)
 
 - All repositories use the GitHub-recommended code security configuration:
-  {% image_with_class "assets/resources/img/github-management-policy/code_security_configurations.png" "" "GitHub Code Security Configurations" %}
+  ![GitHub Code Security Configurations](../assets/code_security_configurations.png)
 
 - Public repositories under VDS use GitHub Advanced Security
   features (i.e. Code Scanning, Secret Scanning).
@@ -255,7 +253,7 @@ Two-factor authentication is required for everyone under the VDS organization.
 
 <ins>Review Tokens Settings</ins>
 
-The active tokens must be reviewed on a monthly basis. Export the log as a CSV and TKTK <!-- attach it to the _name_of_ticket_here_ in internal GitHub. --> \
+The active tokens must be reviewed on a monthly basis. Export the log as a CSV and attach it to the monthly compliance report issue in internal GitHub. --> \
 [https://github.com/organizations/Virginia-Digital-Service/settings/personal-access-tokens/active](https://github.com/organizations/Virginia-Digital-Service/settings/personal-access-tokens/active)
 
 - Who is the owner?
@@ -302,9 +300,9 @@ Please review keys used for third-party apps and GitHub apps: https://github.com
 
 The Virginia-Digital-Service GitHub Organization is currently under the **GitHub free plan**.
 
-{% image_with_class "assets/resources/img/github-management-policy/github_free_plan_features.png" "" "GitHub Free Plan Features" %}
+![GitHub Free Plan Features](../assets/github_free_plan_features.png)
 
-The [usage](https://github.com/settings/billing/summary#usage) of the features below must be reviewed on a monthly basis. Export this information into a report using the “Get Usage Report” button and TKTK
+The [usage](https://github.com/settings/billing/summary#usage) of the features below must be reviewed on a monthly basis. Export this information into a report using the “Get Usage Report” button and attach to the monthly compliance report issue in internal GitHub.
 
 <table>
     <thead>
@@ -354,9 +352,4 @@ For now, no. Admin is only reserved for VDS staff but as we continue to use this
 ##### How do GitHub Teams work? What are the differences between parent teams and child teams?
 
 - Teams can only be made up of members of your organization, outside collaborators are unable to be on a team.
-- You should give parent teams repository access permissions that are safe for every member of the parent team and its child teams. As you move toward the bottom of the hierarchy, you can grant child teams additional, more granular access to
-  more sensitive repositories.
-
-##### Can we add outside collaborators as code reviewers?
-
-Yes! `MAINTAINERS.md` in the repository’s root directory is the ‘source of truth’ for this list of users. This file can be updated indirectly by creating an issue as noted in the outside collaborator section, or directly by creating a Pull Request with Name and github username for the collaborator under the `Reviewers` section. Once this list is updated, a repository admin can grant appropriate levels of access upon request in #cms-ospo or by filing a ticket.
+- You should give parent teams repository access permissions that are safe for every member of the parent team and its child teams. As you move toward the bottom of the hierarchy, you can grant child teams additional, more granular access to more sensitive repositories.
