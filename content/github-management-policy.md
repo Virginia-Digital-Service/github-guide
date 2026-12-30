@@ -136,7 +136,7 @@ All repos in the VDS GitHub organization are public. If you need a private or in
 
 If you are looking to migrate an existing repository hosted in a different organization into a new repository under VDS, you must first complete the [outbound review checklist](./outbound-checklists.md) for your project’s maturity tier.
 
-If you are looking to create a completely new repository, a collection of [TKTK markdown templates](https://dsacms.github.io/ospo-guide/outbound/repository-templates-and-linters/) will be included as part of our repository hygiene standards. GitHub security features such as Dependabot and secret scanning will be enabled.
+If you are looking to create a completely new repository, a collection of [markdown templates](https://dsacms.github.io/ospo-guide/outbound/repository-templates-and-linters/) will be included as part of our repository hygiene standards. GitHub security features such as Dependabot and secret scanning will be enabled.
 
 <!--
 For more information on repository creation using templates, visit:
@@ -148,14 +148,15 @@ Information required:
 
 - Repository Name
 - Repository Description
-- Project’s [Maturity Model Tier (TKTK)](https://github.com/DSACMS/repo-scaffolder/blob/main/maturity-model-tiers.md)
+- Project’s [Maturity Model Tier](https://github.com/DSACMS/repo-scaffolder/blob/main/maturity-model-tiers.md)
 - Repository Topics
 - Project teams to add to repository, such as:
   - Maintainer team
   - Committer team
   - Any other teams/child teams
-- Repository Visibility: private or public
-  - Include an assessment of benefits and risks of selecting this visibility
+- Verification that you are requesting a public repository
+  - Include an assessment of benefits and risks of being public
+  - Private repositories should be created within the [GitHub Enterprise](https://github.com/enterprises/Commonwealth-of-Virginia)
 
 ### Repository-Level Access Requests
 
