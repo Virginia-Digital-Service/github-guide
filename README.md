@@ -1,2 +1,8 @@
 # github-guide
-Guide to using the public GitHub account within VDS
+
+A colleciton of resources for hosting Open Source software in the VDS GitHub Organization.
+
+## Contents
+
+* [GitHub management policy](./content/github-management-policy.md)
+
