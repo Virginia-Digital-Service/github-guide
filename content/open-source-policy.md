@@ -1,27 +1,30 @@
 # Commonwealth of Virginia Open Source Policy
-### Table of Contents
-1. [Authority](https://github.com/Virginia-Digital-Service/github-guide/new/github-management-policy/content#authority)
-2. [Introduction](https://github.com/Virginia-Digital-Service/github-guide/new/github-management-policy/content#2-introduction)
-3. [Overview](https://github.com/Virginia-Digital-Service/github-guide/new/github-management-policy/content#3-overview)
-4. [Scope](https://github.com/Virginia-Digital-Service/github-guide/new/github-management-policy/content#4-scope)
-5. [Strategy](https://github.com/Virginia-Digital-Service/github-guide/new/github-management-policy/content#5-strategy)
-6. [Benefits](https://github.com/Virginia-Digital-Service/github-guide/new/github-management-policy/content#6-benefits)
-7. [Risks](https://github.com/Virginia-Digital-Service/github-guide/new/github-management-policy/content#7-risks)
-8. [Exceptions and Exemptions](https://github.com/Virginia-Digital-Service/github-guide/new/github-management-policy/content#8-exceptions-and-exemptions)
-9. Inbound
-9.1 Adoption and Procurement
-9.2 Custom Development and Contribution
-10. Outbound
-10.1 Community and Upstream Contributions
-10.2 Licenses
-10.3 Public Disclosure Repository Review
-11. Recommended Practices
-11.1 Appendix A: Acceptable List of Licenses
-11.2 Appendix B: Inbound Review Checklist
-11.3 Appendix C: Outbound Review Checklist
-12. Future Changes
-13. Acknowledgements
+<details>
+<summary><h2>Table of Contents</h2></summary>
 
+1. [Authority](#1-authority)
+2. [Introduction](#2-introduction)
+3. [Overview](#3-overview)
+4. [Scope](#4-scope)
+5. [Strategy](#5-strategy)
+6. [Benefits](#6-benefits)
+7. [Risks](#7-risks)
+8. [Exceptions and Exemptions](#8-exceptions-and-exemptions)
+9. [Inbound](#9-inbound)
+    - [9.1 Adoption and Procurement](#91-adoption-and-procurement)
+    - [9.2 Custom Development and Contribution](#92-custom-development-and-contribution)
+10. [Outbound](#10-outbound)
+    - [10.1 Community and Upstream Contributions](#101-community-and-upstream-contributions)
+    - [10.2 Licenses](#102-licenses)
+    - [10.3 Public Disclosure Repository Review](#103-public-disclosure-repository-review)
+11. [Recommended Practices](#11-recommended-practices)
+    - [Appendix A: Acceptable List of Licenses](#appendix-a-acceptable-list-of-licenses)
+    - [Appendix B: Inbound Review Checklist](#appendix-b-inbound-review-checklist)
+    - [Appendix C: Outbound Review Checklist](#appendix-c-outbound-review-checklist)
+12. [Future Changes](#12-future-changes)
+13. [Acknowledgements](#13-acknowledgements)
+
+</details>
 
 ## 1. Authority
 * [Code of Virginia, §2.2-2006](https://law.lis.virginia.gov/vacode/title2.2/partC/section2.2-2006/), 
@@ -73,7 +76,8 @@ and recommended business practices for implementing an open source policy.
 This policy applies to code created or modified by the Commonwealth, whether developed 
 in-house by government staff or through contracts negotiated by the Commonwealth.
 
-__Open Source Software Definition__
+<strong><ins>Open Source Software Definition</strong></ins>
+
 Open Source Software is source code that anyone can study, use, modify, and distribute, 
 under Licenses that meet the Open Source Definition and are approved by the Open Source Initiative.
 
@@ -107,7 +111,112 @@ created by an agency or part of an agency that is an element of the intelligence
 section 3(4) of the National Security Act of 1947; or exempt under section 552(b) of title 5, USC 
 (commonly known as the "Freedom of Information Act") or “The Virginia Freedom of Information Act”.
 * Source code that when shared would create an identifiable risk to the stability, security, or integrity of 
-the agency’s systems or personnel; or an identifiable risk to agency mission, programs, or operations; or
+the agency’s systems or personnel; or an identifiable risk to agency mission, programs, or operations.
 * The Secretary of Administration or Chief Data Officer believes it is in the Commonwealth’s interest
 to exempt sharing the source code. For excepted software, agencies must provide a brief narrative 
 justification for each exception, with redactions as appropriate.
+
+## 9. Inbound
+
+<h3><ins>9.1 Adoption and Procurement</ins></h3>
+
+Agencies shall use OSS when it meets business, architectural, security, licensing, operational, and lifecycle requirements.
+At minimum, OSS must meet these five (5) conditions to be reviewed:
+1. The software must be free to use.
+2. The source code of the software must be publicly available on the Internet.
+3. The license to use the software must be approved by the Open Source Initiative and/or listed in [Appendix A: Pre-Screened Open Source Licenses](#appendix-a-acceptable-list-of-licenses).
+4. The user is not required to agree to terms or conditions prior to the download, or the agency’s legal or procurement office has approved those terms.
+5. The software adheres to inbound review processes as defined by the Virginia IT Agency and the Virginia Digital Service (See [Appendix B](#appendix-b-inbound-review-checklist)).
+
+Agencies shall obtain OSS only from trusted sources.
+
+<h3><ins>9.2 Custom Development and Contribution</ins></h3>
+
+Government employees may contribute to existing OSS projects (including being the primary maintainer) 
+as part of their official duties, so long as they consult with their supervisor first to ensure a 
+common-sense approach for contributions that preserve Operations Security (OPSEC) and 
+further the Government's interests. 
+
+Contractors may contribute to OSS projects at government expense when the government task monitor 
+authorizes such activity as being in the Government’s interest, subject to the scope and provisions of the contract.
+
+Creating a separate, Commonwealth-specific version of any OSS project, for any reason, increases support risk 
+and should be avoided whenever possible. Creating such a Commonwealth-specific fork creates risk by 
+requiring separate maintenance, reducing access to software capabilities from the OSS community, 
+and may require the agency to assume full management responsibility of the software’s source code, thereby increasing costs.
+
+The Commonwealth encourages upstream contributions to OSS projects. Any improvements or new capabilities 
+added to an OSS project whether it be code, commentary, bug reports, feature requests, 
+or overall strategic direction should be contributed back to the upstream open source project 
+via pull/merge request, in accordance with the processes used by that project.
+
+## 10. Outbound
+
+<h3><ins>10.1 Community and Upstream Contributions</ins></h3>
+
+The Commonwealth encourages contributions to its own and upstream open source projects, 
+whether it be code, commentary, bug reports, feature requests, or overall strategic direction.
+
+<h3><ins>10.2 Licenses</ins></h3>
+
+Refer to [Appendix A](#appendix-a-acceptable-list-of-licenses) for the acceptable list of licenses.
+
+<h3><ins>10.3 Public Disclosure Repository Review</ins></h3>
+
+Public repositories shall not contain:
+* Credentials
+* Secrets/API keys
+* PII
+* Confidential information
+* Sensitive security information
+* Production configuration
+* Internal network information
+* Non-public architecture information
+* Agency-restricted data
+
+For a complete review list, see [Appendix C](#appendix-c-outbound-review-checklist).
+
+## 11. Recommended Practices
+<h3><ins>Appendix A: Acceptable List of Licenses</ins></h3>
+
+The following licenses have been pre-screened and do not introduce unacceptable legal, 
+contractual, or intellectual-property risk to the Commonwealth.
+
+| LICENSE | SPDX IDENTIFIER | PURPOSE | URL |
+| --- | --- | --- | --- |
+| GNU Affero General Public License v3.0 | AGPL-3.0 | Source Code | https://opensource.org/license/agpl-3-0 |
+| GNU General Public License v3.0 | GPL-3.0 | Source Code | https://opensource.org/license/gpl-3-0 |
+| Apache License 2.0 | Apache-2.0 | Source Code | https://opensource.org/license/apache-2-0 |
+| BSD + Patent | BSD-2-Clause-Patent | Source Code | https://opensource.org/license/bsd-2-clause-patent |
+| Eclipse Public License 2.0 | EPL-2.0 | Source Code | https://opensource.org/license/EPL-2.0 |
+| Mozilla Public License 2.0 | MPL-2.0 | Source Code | https://opensource.org/license/MPL-2.0 |
+| Creative Commons Attribution 4.0 | CC-BY-4.0 | Content | https://creativecommons.org/licenses/by/4.0/ |
+| Creative Commons Attribution Share Alike 4.0 | CC-BY-SA-4.0 | Content | https://creativecommons.org/licenses/by-sa/4.0/ |
+| Creative Commons Zero v1.0 | CC0-1.0 | Content | https://creativecommons.org/publicdomain/zero/1.0/ |
+
+
+<h3><ins>Appendix B: Inbound Review Checklist</ins></h3>
+
+(This section is currently a work in progress.)
+
+<h3><ins>Appendix C: Outbound Review Checklist</ins></h3>
+
+(This section is currently a work in progress.)
+
+## 12. Future Changes
+This policy is a living document, and changes to this policy in the future will be handled 
+via issues and pull requests in the [Open Source Policy GitHub repository](https://github.com/Virginia-Digital-Service/github-guide/).
+
+## 13. Acknowledgements
+The Commonwealth of Virginia would like to thank the following agencies for 
+their inspirational work in the use of Free/Open Source Software:
+* [California Open Source Portal Policy](https://code.ca.gov/Handbook?Tab=2)
+* [Centers for Medicare and Medicaid Services Technical Reference Architecture](https://security.cms.gov/policy-guidance/cms-technical-reference-architecture#open-source-software)
+* [Cybersecurity and Infrastructure Security Agency Open Source Policy](https://github.com/cisagov/development-guide/blob/develop/open-source-policy/policy.md)
+* [Department of Homeland Security Open Source Release Process](https://www.dhs.gov/scip)
+* [M-16-12 Federal Source Code Policy](https://obamawhitehouse.archives.gov/sites/default/files/omb/memoranda/2016/m_16_21.pdf)
+* [New York State Information Technology Policy](https://its.ny.gov/system/files/documents/2025/02/its-p19-005-open-source.pdf)
+* [18F Open Source Policy](https://github.com/18F/open-source-policy/blob/master/policy.md)
+
+
+
