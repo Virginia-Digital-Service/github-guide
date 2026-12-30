@@ -1,20 +1,8 @@
----
-title: Outbound Checklists
-description: CMS OSPO Outbound Review Checklists
-permalink: /outbound/outbound-checklists/
-layout: layouts/page
-section: outbound
-tags: ospo
-eleventyNavigation:
-  parent: ospo-outbound
-  key: ospo-outbound-outboundchecklists
-  order: 5
-  title: Outbound Checklists
-sidenav: true
-sticky_sidenav: true
----
+# Outbound Open Source Checklist
 
-Our outbound review checklists outlines our process of approving VDS-developed software to be released as open source:
+Our outbound review checklists outlines our process of approving VDS-developed software to be released as open source. These guidelines have been adopted from the excellent work at the CMS Open Source Policy Office.
+
+The default tier for VDS projects is tier 3: `Individuals/Teams outside the Agency will work on the project`
 
 _Benefits & Risks_
 
